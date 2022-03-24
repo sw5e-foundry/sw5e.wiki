@@ -4,10 +4,10 @@ For those volunteering to help with development thank you for your time and effo
 
 **We use pull requests to be able to track the changes to the system. Please use pull requests when submitting commits.**
 
-### The master branch holds the current stable build for the system.
+### The `master` branch holds the current stable build for the system.
 This is the source for the manifest link.
 
-### The beta branch holds the upcoming release for testing.
+### The `beta` branch holds the upcoming release for testing.
 This can be downloaded to bang on and see what falls out. Please report any bugs via the Issues here or on the [SW5E Foundry Dev Discord](https://discord.gg/QMvJG6nHQD).
 
 ### The `Develop #.x` branch holds the upcoming major feature release build for the system.

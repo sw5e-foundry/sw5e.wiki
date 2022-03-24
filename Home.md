@@ -1,6 +1,8 @@
-Welcome to the SW5E FoundryVTT wiki!
+# Welcome to the SW5E FoundryVTT wiki!
 
-For those volunteering to help with development please see the following.
+For those volunteering to help with development thank you for your time and effort! Please see the following organizational structure for pull requests.
+
+**We use pull requests to be able to track the changes to the system. Please use pull requests when submitting commits.**
 
 ### The master branch holds the current stable build for the system.
 This is the source for the manifest link.

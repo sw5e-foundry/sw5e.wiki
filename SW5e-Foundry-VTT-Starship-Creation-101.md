@@ -27,4 +27,17 @@ https://sw5e.com/rules/sotg
 Well done! The base construction of your starship is complete! 
 
 # Customizing Your Starship
-WIP... Will be added shortly!
+
+1. Locate and open the _**STARSHIP MODIFICATION**_ compendium. Drag any desired mods from the compendium onto the starship.
+
+2. Repeat this process, but use the _**STARSHIP WEAPONS**_, _**STARSHIP EQUIPMENT**_, and _**STARSHIP ARMOR**_ compendiums instead. 
+
+![image](https://github.com/sw5e-foundry/sw5e/assets/117317204/ef2838ef-0323-4af9-bfb8-22a15dc814b7)
+
+3. Once everything is added, it will automatically be placed into your ships "Cargo" tab. From there, you must "Equip" each item. Doing so will cause a pop-up to appear informing you of how long the part will take to install as well as the cost to do so. Simply click OK, and the item will be install. Repeat as needed for the other equipment. Any stat altering items will automatically apply those bonuses as well!
+
+![Example2](https://github.com/sw5e-foundry/sw5e/assets/117317204/3965d219-a0b1-477d-98b0-4e6d1c6d30ef)
+
+* Unequipping equipment from a starship will also display a message announcing the cost and time required to remove that component.
+
+Well done! Your starship is now customized- We are nearly finished!

@@ -18,7 +18,7 @@ https://sw5e.com/rules/sotg
 5. **IMPORTANT!!** Open the starship size's advancement tab, and click on Modify Choices to roll Hull and Shield Dice. The _**first**_ dice amount for both the hull and shields should be the **MAXIMIUM **roll on that dice. Do not manually add any modifiers. For example, if you are making a medium ship, you would enter 8 for both hull and shield points. (See chapter 3 of SotG above for full details)
 ![Example](https://github.com/sw5e-foundry/sw5e/assets/117317204/de762786-74b5-4b56-b038-fa2ba3845d0f)
 
-Congrats! The base starship is complete! 
+Well done! The base construction of your starship is complete! 
 
 # Customizing Your Starship
 

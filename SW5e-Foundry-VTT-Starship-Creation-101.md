@@ -19,7 +19,7 @@ https://sw5e.com/rules/sotg
 4. Open the _**STARSHIP FEATURES**_ compendium, and search for your ship's desired role. Drag & drop it onto the ship's character sheet. Additionally, add any features the starship gains at tier 0 from the same compendium. 
 
 5. **IMPORTANT!!** Open the "Features" tab on your starship. Locate your ship's size and click the small pencil icon on the right to edit the entry. From there, open the starship size's advancement tab, and click on Modify Choices to roll Hull and Shield Dice. 
-* Click on "Take Average" for this step. You may also manually enter an amount instead if preferred.
+* Click on "Take Average" for this step. Alternatively, you may also click on "roll", or manually enter an amount instead if preferred.
 * (See chapter 3 of SotG above for full details)
 
 ![Example](https://github.com/sw5e-foundry/sw5e/assets/117317204/c3ad6f78-0244-49cc-9727-2d8fbbc0b704)

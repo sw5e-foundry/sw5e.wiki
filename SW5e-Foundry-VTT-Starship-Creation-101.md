@@ -11,8 +11,8 @@ https://sw5e.com/rules/sotg
 ![image](https://github.com/sw5e-foundry/sw5e/assets/117317204/b4532eda-4ff3-4182-9971-d9a00aa574bc)
 
 2. If desired, select a different starship size from the _**STARSHIP TYPES**_ compendium. The default is medium. Simply drag and drop the desired size on the the ship's character sheet.
-![image](https://github.com/sw5e-foundry/sw5e/assets/117317204/bc123215-aa04-451a-9ac6-cca03f96d7bf)
 
+![image](https://github.com/sw5e-foundry/sw5e/assets/117317204/bc123215-aa04-451a-9ac6-cca03f96d7bf)
 
 3. Assign the starships' ability scores.
 

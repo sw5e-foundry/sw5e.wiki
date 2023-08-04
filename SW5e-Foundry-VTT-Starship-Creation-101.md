@@ -57,7 +57,7 @@ Well done! Your starship is now customized- We are nearly finished!
 
 4. Lastly, drag the character onto the starship's character sheet and select whether they are crew, the pilot, or a passenger.
 
-![Example5](https://github.com/sw5e-foundry/sw5e/assets/117317204/1d53b2c3-f2ae-473a-aeea-0b648115a36a)
+![Example5](https://github.com/sw5e-foundry/sw5e/assets/117317204/7c248fbc-67e0-4a1c-9522-4dfafab003b9)
 
 Congratulations! You're now ready to take on the galaxy- May the force be with you!
 

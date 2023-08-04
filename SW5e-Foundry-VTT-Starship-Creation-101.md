@@ -41,3 +41,24 @@ Well done! The base construction of your starship is complete!
 * Unequipping equipment from a starship will also display a message announcing the cost and time required to remove that component.
 
 Well done! Your starship is now customized- We are nearly finished!
+
+# Crew & Deployments
+
+1. Open the character sheet of the character you want to add a deployment to. Remember that all characters start at Rank 0 in a deployment. That said, we only want to add a deployment to a character which has reached at _least level 1_ in their chosen deployment_.
+
+2. Navigate to the "SotG" tab on the character sheet. Open the _**DEPLOYMENTS**_ compendium, and drag the chosen deployment into the character sheet.
+* Since we are only adding a deployment once a character has reached at least level 1, we will also need to add the appropriate features they gain.
+
+![Example3](https://github.com/sw5e-foundry/sw5e/assets/117317204/54397dcd-2ed7-4467-9763-55ad83132f09)
+
+3. Open the _**VENTURES**_ compendium, and drag your selected venture onto the character sheet. Then, repeat this process for any remaining abilities utilizing the _**DEPLOYMENT FEATURES**_ compendium. In the example above, Braylo Coo is a Rank 1 gunner. As such, he gets to choose a venture and two gambits. 
+
+![Example4](https://github.com/sw5e-foundry/sw5e/assets/117317204/a6b38501-8584-4eb4-947c-023f63aea811)
+
+4. Lastly, drag the character onto the starship's character sheet and select whether they are crew, the pilot, or a passenger.
+
+![Example5](https://github.com/sw5e-foundry/sw5e/assets/117317204/1d53b2c3-f2ae-473a-aeea-0b648115a36a)
+
+Congratulations! You're now ready to take on the galaxy- May the force be with you!
+
+# Misc Quirks

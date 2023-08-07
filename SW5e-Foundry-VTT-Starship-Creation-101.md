@@ -66,7 +66,9 @@ Congratulations! You're now ready to take on the galaxy- May the force be with y
 * When in combat, you must change the currently "active" crew member within the SotG tab when it is their turn by clicking the X next to their name. A checkmark next to the player's name signifies that the player is "Active". This way, it will add the appropriate modifiers for that user. Unfortunately there is no way to automate this at this time.
 
 Active
+
 ![image](https://github.com/sw5e-foundry/sw5e/assets/117317204/80eb1008-6332-4911-a4a2-792117ee8470)
 
 Inactive
+
 ![image](https://github.com/sw5e-foundry/sw5e/assets/117317204/6776839e-f03c-4e64-afca-b2dc5424db4b)
